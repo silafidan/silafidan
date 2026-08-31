@@ -18,4 +18,4 @@ I enjoy building practical projects and improving my software development skills
 ## Contact
 
 💼 [LinkedIn](https://www.linkedin.com/in/meryem-s%C4%B1la-fidan-172b3231a/)
-📧 [Email](silafidan40@gmail.com)
+📧 silafidan40@gmail.com
