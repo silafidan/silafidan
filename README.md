@@ -1,4 +1,4 @@
-# Hi, I'm Sıla 👋
+# Hi, I'm  Meryem Sıla 👋
 
 I'm a **Computer Engineering graduate** interested in software development, artificial intelligence, and backend development.
 
